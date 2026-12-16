@@ -1,0 +1,225 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8A374DB562C4BD8CFA04B7A4 /* AgentsLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA2FAC3CF3885B56B9EEA218 /* AgentsLabApp.swift */; };
+		40BEC5C46CB82B9940671E03 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A3D2D499B69BA8FE37E9562 /* Models.swift */; };
+		8F1586EE5D9604AA9732D7BD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 012F1C5DC52FE842D75A4093 /* ContentView.swift */; };
+		B2AE0B273D2C82E1C877ABD5 /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8229598ACC79AE59799DF177 /* PreferencesView.swift */; };
+		5DFD461DB6F280E6AE0056C5 /* PromptsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B47700CB152677813F73E8D /* PromptsSheetView.swift */; };
+		C11BC71C85CE24D7222A1316 /* TabsManagerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB068867B55B81BC667B1BBB /* TabsManagerSheet.swift */; };
+		3A9004BC29EF76C872EAE2F7 /* WebContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71F1CE70DAA2C2AB35600EB3 /* WebContainerView.swift */; };
+		97AE3C8B30253AC112D69917 /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CDEC6E34A1259755DD820E0 /* BackupService.swift */; };
+		57185011650FD31B0DE32F20 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0BA80A774C7C022A2AEB35 /* DownloadManager.swift */; };
+		C0F0B7B04F83FC9D60C9CC8B /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B1DF4757986FEB923890B56 /* SessionStore.swift */; };
+		A3798322CAA61B201627DDD4 /* WebTabController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 696FB3A64566FF1B7E1D2189 /* WebTabController.swift */; };
+		31F7F28B1FC39548A7CF964B /* ZipArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1104D7090BA245334C25D4 /* ZipArchive.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5A299D4669C309B708F6C72D /* Agents Lab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Agents Lab.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9EC508133B0C7150E10E9709 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = AgentsLab/Info.plist; sourceTree = "<group>"; };
+		FA2FAC3CF3885B56B9EEA218 /* AgentsLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/AgentsLabApp.swift"; sourceTree = "<group>"; };
+		6A3D2D499B69BA8FE37E9562 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Models/Models.swift"; sourceTree = "<group>"; };
+		012F1C5DC52FE842D75A4093 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Views/ContentView.swift"; sourceTree = "<group>"; };
+		8229598ACC79AE59799DF177 /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Views/PreferencesView.swift"; sourceTree = "<group>"; };
+		7B47700CB152677813F73E8D /* PromptsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Views/PromptsSheetView.swift"; sourceTree = "<group>"; };
+		BB068867B55B81BC667B1BBB /* TabsManagerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Views/TabsManagerSheet.swift"; sourceTree = "<group>"; };
+		71F1CE70DAA2C2AB35600EB3 /* WebContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Views/WebContainerView.swift"; sourceTree = "<group>"; };
+		8CDEC6E34A1259755DD820E0 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Services/BackupService.swift"; sourceTree = "<group>"; };
+		CB0BA80A774C7C022A2AEB35 /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Services/DownloadManager.swift"; sourceTree = "<group>"; };
+		7B1DF4757986FEB923890B56 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Services/SessionStore.swift"; sourceTree = "<group>"; };
+		696FB3A64566FF1B7E1D2189 /* WebTabController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Services/WebTabController.swift"; sourceTree = "<group>"; };
+		3A1104D7090BA245334C25D4 /* ZipArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AgentsLab/Services/ZipArchive.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		424153ED3CD079DB4DB459AF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				9EC508133B0C7150E10E9709 /* Info.plist */,
+				FA2FAC3CF3885B56B9EEA218 /* AgentsLabApp.swift */,
+				6A3D2D499B69BA8FE37E9562 /* Models.swift */,
+				012F1C5DC52FE842D75A4093 /* ContentView.swift */,
+				8229598ACC79AE59799DF177 /* PreferencesView.swift */,
+				7B47700CB152677813F73E8D /* PromptsSheetView.swift */,
+				BB068867B55B81BC667B1BBB /* TabsManagerSheet.swift */,
+				71F1CE70DAA2C2AB35600EB3 /* WebContainerView.swift */,
+				8CDEC6E34A1259755DD820E0 /* BackupService.swift */,
+				CB0BA80A774C7C022A2AEB35 /* DownloadManager.swift */,
+				7B1DF4757986FEB923890B56 /* SessionStore.swift */,
+				696FB3A64566FF1B7E1D2189 /* WebTabController.swift */,
+				3A1104D7090BA245334C25D4 /* ZipArchive.swift */,
+				547D009064F7C3F13BEF3460 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		547D009064F7C3F13BEF3460 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5A299D4669C309B708F6C72D /* Agents Lab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3E13CB68A2E7F40ECA7A911B /* AgentsLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8CF598ACC897FE8648893EB5 /* Build configuration list for PBXNativeTarget "AgentsLab" */;
+			buildPhases = (
+				7A70D71C385290AF96BF1031 /* Sources */,
+				424153ED3CD079DB4DB459AF /* Frameworks */,
+				285BB1C1430063331E9F5DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AgentsLab;
+			productName = "Agents Lab";
+			productReference = 5A299D4669C309B708F6C72D /* Agents Lab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FDF6B3CB14D14414E855F7E4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = AD8DC1A475C1871509FE9877 /* Build configuration list for PBXProject "AgentsLab" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 547D009064F7C3F13BEF3460 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3E13CB68A2E7F40ECA7A911B /* AgentsLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		285BB1C1430063331E9F5DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7A70D71C385290AF96BF1031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A374DB562C4BD8CFA04B7A4 /* AgentsLabApp.swift in Sources */,
+				40BEC5C46CB82B9940671E03 /* Models.swift in Sources */,
+				8F1586EE5D9604AA9732D7BD /* ContentView.swift in Sources */,
+				B2AE0B273D2C82E1C877ABD5 /* PreferencesView.swift in Sources */,
+				5DFD461DB6F280E6AE0056C5 /* PromptsSheetView.swift in Sources */,
+				C11BC71C85CE24D7222A1316 /* TabsManagerSheet.swift in Sources */,
+				3A9004BC29EF76C872EAE2F7 /* WebContainerView.swift in Sources */,
+				97AE3C8B30253AC112D69917 /* BackupService.swift in Sources */,
+				57185011650FD31B0DE32F20 /* DownloadManager.swift in Sources */,
+				C0F0B7B04F83FC9D60C9CC8B /* SessionStore.swift in Sources */,
+				A3798322CAA61B201627DDD4 /* WebTabController.swift in Sources */,
+				31F7F28B1FC39548A7CF964B /* ZipArchive.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7F8F5E31FFFEF15AA4B57253 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A4E767B00A47D2079AA9466A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		272C43D0290559182151778F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = AgentsLab/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.krishnapandey.AgentsLab.ios;
+				PRODUCT_NAME = "Agents Lab";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EC98E006A4FE255BC13674FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = AgentsLab/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.krishnapandey.AgentsLab.ios;
+				PRODUCT_NAME = "Agents Lab";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AD8DC1A475C1871509FE9877 /* Build configuration list for PBXProject "AgentsLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F8F5E31FFFEF15AA4B57253 /* Debug */,
+				A4E767B00A47D2079AA9466A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8CF598ACC897FE8648893EB5 /* Build configuration list for PBXNativeTarget "AgentsLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				272C43D0290559182151778F /* Debug */,
+				EC98E006A4FE255BC13674FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FDF6B3CB14D14414E855F7E4 /* Project object */;
+}

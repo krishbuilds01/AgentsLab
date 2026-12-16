@@ -1,0 +1,17 @@
+# macOS / OS
+.DS_Store
+*.swp
+
+# SwiftPM & Xcode build outputs
+.build/
+build/
+DerivedData/
+*.xcarchive
+*.xcuserdata
+xcuserdata/
+
+# Packaged binaries / local exports
+*.dmg
+*.ipa
+*.zip
+*.app/

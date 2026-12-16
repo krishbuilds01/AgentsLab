@@ -1,0 +1,21 @@
+name: AgentsLab
+options:
+  bundleIdPrefix: com.krishnapandey
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  AgentsLab:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: AgentsLab
+    info:
+      path: AgentsLab/Info.plist
+    settings:
+      base:
+        PRODUCT_NAME: "Agents Lab"
+        PRODUCT_BUNDLE_IDENTIFIER: com.krishnapandey.AgentsLab.ios
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
